@@ -20,7 +20,7 @@ the example slide. Run `make fixtures` to do this again while the server runs.
 Docker publishes the port to this machine only, so the network cannot open the dev server. A
 phone opens the slides through a tunnel (see [Phone](#phone)). The toolbar also shows through the
 tunnel, but the profiler behind it opens only on `localhost`: the tunnel gets a 404 for it (see
-the `Caddyfile`).
+`etc/frankenphp/Caddyfile`).
 
 Keys of the deck: `→` `↓` `PageDown` `Space` `n` (next), `←` `↑` `PageUp` `p`
 (previous), `Home` (first slide).

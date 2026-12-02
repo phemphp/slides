@@ -15,7 +15,7 @@
 ###< symfony/asset-mapper ###
 
 ###> app ###
-/compose.override.yaml
+/etc/docker/compose.override.yaml
 /.playwright-mcp/
 ###< app ###
 

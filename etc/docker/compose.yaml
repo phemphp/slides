@@ -1,10 +1,11 @@
 # The dev server: the project is mounted, phemc and Tailwind build again on each change.
 # The presentation uses it too: the deck shows the debug toolbar of Symfony.
+# The paths start at the root of the project: the Makefile gives it as the project directory.
 name: slides-dev
 
 services:
   app:
-    build: { context: ., target: dev }
+    build: { context: ., dockerfile: etc/docker/Dockerfile, target: dev }
     # Docker publishes the port to this machine only: a phone opens the slides through a tunnel
     # (make tunnel), not through the network. The Caddyfile needs this for the profiler.
     ports: ["127.0.0.1:8080:8080"]

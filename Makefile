@@ -1,7 +1,11 @@
 # The common tasks of the project. Run "make" to see the list.
 #   make up, make console c="debug:router", make test
 
-DEV  = docker compose
+# The Docker files are in etc/docker/. The project directory stays the root of the project, so the
+# paths of the compose files (the build context, the mounts) start there. Compose finds the
+# override file by itself only next to a compose.yaml in its working directory: add it when it is there.
+COMPOSE_DIR = etc/docker
+DEV  = docker compose --project-directory . -f $(COMPOSE_DIR)/compose.yaml $(addprefix -f ,$(wildcard $(COMPOSE_DIR)/compose.override.yaml))
 EXEC = $(DEV) exec app
 
 # The public URL of the slides: the URL of a tunnel to the dev server (make tunnel). The QR code
@@ -52,7 +56,7 @@ test: ## Run the tests
 	$(EXEC) php bin/phpunit $(c)
 
 # The link is relative: it resolves to ../phem on the host and to /phem in the container
-# (compose.override.yaml mounts it there).
+# (etc/docker/compose.override.yaml mounts it there).
 phem-link: ## Link vendor/phem/phem to the local phem checkout (../phem)
 	@test -d ../phem || { echo "Clone phem next to this project: ../phem"; exit 1; }
 	rm -rf vendor/phem/phem && ln -s ../../../phem vendor/phem/phem

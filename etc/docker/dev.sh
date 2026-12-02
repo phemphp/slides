@@ -17,4 +17,4 @@ php bin/console tailwind:build --watch &
 # The workers restart when a PHP class in src/ changes.
 export FRANKENPHP_WORKER_CONFIG='watch ./src/**/*.php'
 # phemc builds again when a .phem file changes, then restarts FrankenPHP.
-exec vendor/bin/phemc watch src --exec "frankenphp run --config Caddyfile"
+exec vendor/bin/phemc watch src --exec "frankenphp run --config etc/frankenphp/Caddyfile"

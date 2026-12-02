@@ -13,4 +13,4 @@ WORKDIR /app
 # The project is mounted at /app. The presentation also uses this image: the deck shows the
 # debug toolbar of Symfony.
 FROM base AS dev
-CMD ["docker/dev.sh"]
+CMD ["etc/docker/dev.sh"]
