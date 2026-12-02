@@ -1,6 +1,6 @@
 <?phem
 
-namespace App\Ui\Page;
+namespace App\Ui;
 
 use App\Ui\Component\Deck;
 use App\Ui\Layout\Document;
@@ -8,7 +8,7 @@ use Phem\Attribute\Page;
 use Phem\Node;
 
 #[Page('/')]
-function Home(): Node
+function HomePage(): Node
 {
     return (
         <Document title="Phem">
