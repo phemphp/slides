@@ -14,6 +14,9 @@ make up
 Open http://localhost:8080/. The presentation uses the dev server too: the deck shows the debug
 toolbar of Symfony.
 
+Each start of the dev server loads the fixtures: it empties all the tables, then adds the post of
+the example slide. Run `make fixtures` to do this again while the server runs.
+
 Docker publishes the port to this machine only, so the network cannot open the dev server. A
 phone opens the slides through a tunnel (see [Phone](#phone)). The toolbar also shows through the
 tunnel, but the profiler behind it opens only on `localhost`: the tunnel gets a 404 for it (see

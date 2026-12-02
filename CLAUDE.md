@@ -11,4 +11,4 @@ Do not write migrations. Update the schema directly with
 - `docker/dev.sh` runs `doctrine:schema:update --force` at start, so each new database gets the
   tables.
 - Seed the data with the fixtures: `bin/console doctrine:fixtures:load` (dev only; it empties
-  all the tables first).
+  all the tables first). `docker/dev.sh` also runs it at start.
