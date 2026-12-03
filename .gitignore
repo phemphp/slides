@@ -16,6 +16,9 @@
 
 ###> app ###
 /etc/docker/compose.override.yaml
+# Symfony generates these files again when it builds the container.
+/config/reference.php
+/config/schema.json
 /.playwright-mcp/
 ###< app ###
 
