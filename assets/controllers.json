@@ -100,6 +100,10 @@
                 "enabled": false,
                 "fetch": "lazy"
             },
+            "install": {
+                "enabled": false,
+                "fetch": "lazy"
+            },
             "image-input": {
                 "enabled": false,
                 "fetch": "lazy"

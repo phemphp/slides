@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "446841ec2fc166075458428d50b0a7dc",
+    "content-hash": "bf07bd8e357d027a29a2caf78439186c",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -1402,16 +1402,16 @@
         },
         {
             "name": "phem/phem",
-            "version": "v0.10.2",
+            "version": "v0.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phemphp/phem.git",
-                "reference": "adb19c4f0a4e59366ca2e7c2e8d08733d308d38c"
+                "reference": "644a056ae23b34dee705f81b2e50f58ca7ec9606"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phemphp/phem/zipball/adb19c4f0a4e59366ca2e7c2e8d08733d308d38c",
-                "reference": "adb19c4f0a4e59366ca2e7c2e8d08733d308d38c",
+                "url": "https://api.github.com/repos/phemphp/phem/zipball/644a056ae23b34dee705f81b2e50f58ca7ec9606",
+                "reference": "644a056ae23b34dee705f81b2e50f58ca7ec9606",
                 "shasum": ""
             },
             "require": {
@@ -1426,10 +1426,10 @@
                 "symfony/routing": "^7.4|^8.0",
                 "symfony/stimulus-bundle": "^3.6",
                 "symfony/twig-bundle": "^7.4|^8.0",
-                "twig/twig": "^3.31.1"
+                "twig/twig": "^3.31.1|^4.0"
             },
             "require-dev": {
-                "doctrine/orm": "^3.7",
+                "doctrine/orm": "^3.8",
                 "friendsofphp/php-cs-fixer": "^3.95",
                 "phpstan/phpstan": "^2.3.2",
                 "phpstan/phpstan-phpunit": "^2.1",
@@ -1486,7 +1486,7 @@
             ],
             "support": {
                 "issues": "https://github.com/phemphp/phem/issues",
-                "source": "https://github.com/phemphp/phem/tree/v0.10.2"
+                "source": "https://github.com/phemphp/phem/tree/v0.13.0"
             },
             "funding": [
                 {
@@ -1494,25 +1494,25 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-24T14:21:38+00:00",
-            "published-time": "2026-11-24T14:21:42+00:00"
+            "time": "2026-12-03T10:25:44+00:00",
+            "published-time": "2026-12-03T10:25:49+00:00"
         },
         {
             "name": "phem/ui-base",
-            "version": "v0.8.1",
+            "version": "v0.8.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phemphp/ui-base.git",
-                "reference": "9f9ad6e5dd1b486cbb7cdbe8afeb69342e115404"
+                "reference": "328302612d8b09316c36a52a268ae8c31040c18c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phemphp/ui-base/zipball/9f9ad6e5dd1b486cbb7cdbe8afeb69342e115404",
-                "reference": "9f9ad6e5dd1b486cbb7cdbe8afeb69342e115404",
+                "url": "https://api.github.com/repos/phemphp/ui-base/zipball/328302612d8b09316c36a52a268ae8c31040c18c",
+                "reference": "328302612d8b09316c36a52a268ae8c31040c18c",
                 "shasum": ""
             },
             "require": {
-                "phem/phem": "^0.10.2",
+                "phem/phem": "^0.13.0",
                 "php": ">=8.4",
                 "symfony/config": "^7.4|^8.0",
                 "symfony/dependency-injection": "^7.4|^8.0",
@@ -1527,7 +1527,8 @@
             },
             "suggest": {
                 "ext-intl": "For the `format` and `locale` props of Meter and Progress",
-                "symfony/asset-mapper": "To load the theme CSS of the package with the @phem/ui-base logical path"
+                "symfony/asset-mapper": "To load the theme CSS of the package with the @phem/ui-base logical path",
+                "symfonycasts/tailwind-bundle": "To build the Tailwind CSS with AssetMapper, with no Node.js"
             },
             "type": "symfony-bundle",
             "extra": {
@@ -1561,10 +1562,10 @@
             ],
             "support": {
                 "issues": "https://github.com/phemphp/ui-base/issues",
-                "source": "https://github.com/phemphp/ui-base/tree/v0.8.1"
+                "source": "https://github.com/phemphp/ui-base/tree/v0.8.5"
             },
-            "time": "2026-11-24T15:23:09+00:00",
-            "published-time": "2026-11-24T15:23:16+00:00"
+            "time": "2026-12-03T12:09:39+00:00",
+            "published-time": "2026-12-03T12:09:45+00:00"
         },
         {
             "name": "psr/cache",
